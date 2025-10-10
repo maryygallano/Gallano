@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flutter Hello World App
 
 A comprehensive Flutter mobile application demonstrating various UI components, navigation patterns, and architectural concepts.
@@ -253,3 +254,7 @@ This project is for educational purposes as part of Activity 1-2.
 ---
 
 **Note**: This app was built following Flutter best practices and demonstrates various UI patterns and architectural concepts suitable for learning and development.
+=======
+# Gallano
+Activities in PROFE8
+>>>>>>> bcfea14de2b85c47d3cbfd7623cd0be73a7b50f5
