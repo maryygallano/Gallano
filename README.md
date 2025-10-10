@@ -251,9 +251,6 @@ This project demonstrates:
 
 This project is for educational purposes as part of Activity 1-2.
 
----
-
-**Note**: This app was built following Flutter best practices and demonstrates various UI patterns and architectural concepts suitable for learning and development.
 =======
 # Gallano
 Activities in PROFE8
